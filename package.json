@@ -1,0 +1,37 @@
+{
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.948.0",
+    "bcrypt": "^6.0.0",
+    "chalk": "^5.6.2",
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.0.0",
+    "multer": "^2.0.2",
+    "nanoid": "^5.1.6",
+    "nodemailer": "^7.0.11",
+    "socket.io": "^4.8.3",
+    "zod": "^4.1.13"
+  },
+  "name": "social-app",
+  "version": "1.0.0",
+  "main": "./dist/index.js",
+  "scripts": {
+    "start": "rmdir /s /q dist && tsc",
+    "start:dev": "node --env-file=.env --watch ./dist/index.js",
+    "start:conc": "concurrently \"tsc -w\" \"npm run start:dev\" "
+  },
+  "type": "commonjs",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.5",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.0.0",
+    "@types/nodemailer": "^7.0.4"
+  }
+}
